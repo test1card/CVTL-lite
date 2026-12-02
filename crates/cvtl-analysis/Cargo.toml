@@ -1,0 +1,10 @@
+[package]
+name = "cvtl-analysis"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+cvtl-core = { path = "../cvtl-core" }
+cvtl-physics = { path = "../cvtl-physics" }
+serde.workspace = true
